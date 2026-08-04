@@ -1,65 +1,69 @@
-{
-    "name": "moe/laravel-vendor-b2b",
-    "description": "Vendor B2B module — Vendor, Purchase Order, Payout",
-    "type": "library",
-    "license": "MIT",
-    "keywords": [
-        "laravel",
-        "vendor",
-        "b2b",
-        "purchase-order",
-        "payout",
-        "supplier",
-        "moe"
-    ],
-    "authors": [
-        {
-            "name": "MindOfEmanizer",
-            "email": "mindofemanizer@users.noreply.github.com"
-        }
-    ],
-    "support": {
-        "issues": "https://github.com/mindofemanizer/MOE-Laravel-Vendor-B2B/issues",
-        "source": "https://github.com/mindofemanizer/MOE-Laravel-Vendor-B2B"
-    },
-    "require": {
-        "php": "^8.2",
-        "illuminate/support": "^11.0|^12.0|^13.0",
-        "moe/laravel-core": "dev-main"
-    },
-    "require-dev": {
-        "orchestra/testbench": "^9.0",
-        "phpunit/phpunit": "^10.5"
-    },
-    "autoload": {
-        "psr-4": {
-            "Moe\\VendorB2B\\": "src/"
-        }
-    },
-    "autoload-dev": {
-        "psr-4": {
-            "Moe\\VendorB2B\\Tests\\": "tests/"
-        }
-    },
-    "repositories": [
-        {
-            "type": "vcs",
-            "url": "https://github.com/mindofemanizer/MOE-Laravel-Core"
-        }
-    ],
-    "extra": {
-        "laravel": {
-            "providers": [
-                "Moe\\VendorB2B\\VendorB2BServiceProvider"
-            ]
-        }
-    },
-    "scripts": {
-        "test": "phpunit"
-    },
-    "config": {
-        "sort-packages": true
-    },
-    "minimum-stability": "dev",
-    "prefer-stable": true
+﻿{
+    "name":  "moe/laravel-vendor-b2b",
+    "description":  "Vendor B2B module â€” Vendor, Purchase Order, Payout",
+    "type":  "library",
+    "license":  "MIT",
+    "keywords":  [
+                     "laravel",
+                     "vendor",
+                     "b2b",
+                     "purchase-order",
+                     "payout",
+                     "supplier",
+                     "moe"
+                 ],
+    "authors":  [
+                    {
+                        "name":  "MindOfEmanizer",
+                        "email":  "mindofemanizer@users.noreply.github.com"
+                    }
+                ],
+    "support":  {
+                    "issues":  "https://github.com/mindofemanizer/MOE-Laravel-Vendor-B2B/issues",
+                    "source":  "https://github.com/mindofemanizer/MOE-Laravel-Vendor-B2B"
+                },
+    "require":  {
+                    "php":  "^8.2",
+                    "illuminate/support":  "^11.0|^12.0|^13.0",
+                    "moe/laravel-core":  "dev-main"
+                },
+    "require-dev":  {
+                        "orchestra/testbench":  "^9.0",
+                        "pestphp/pest":  "^3.0"
+                    },
+    "autoload":  {
+                     "psr-4":  {
+                                   "Moe\\VendorB2B\\":  "src/"
+                               }
+                 },
+    "autoload-dev":  {
+                         "psr-4":  {
+                                       "Moe\\VendorB2B\\Tests\\":  "tests/"
+                                   }
+                     },
+    "repositories":  [
+                         {
+                             "type":  "vcs",
+                             "url":  "https://github.com/mindofemanizer/MOE-Laravel-Core"
+                         }
+                     ],
+    "extra":  {
+                  "laravel":  {
+                                  "providers":  [
+                                                    "Moe\\VendorB2B\\VendorB2BServiceProvider"
+                                                ]
+                              }
+              },
+    "scripts":  {
+                    "test":  "pest",
+                    "test-coverage":  "pest --coverage"
+                },
+    "config":  {
+                   "sort-packages":  true,
+                   "allow-plugins":  {
+                                         "pestphp/pest-plugin":  true
+                                     }
+               },
+    "minimum-stability":  "dev",
+    "prefer-stable":  true
 }
