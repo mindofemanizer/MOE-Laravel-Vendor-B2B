@@ -1,11 +1,11 @@
-# MOE-Laravel-Vendor-B2B
+﻿# MOE-Laravel-Vendor-B2B
 
-Vendor B2B module for MOE ecosystem — Vendor, Purchase Order, Payout.
+Vendor B2B module for MOE ecosystem â€” Vendor, Purchase Order, Payout.
 
 ## Installation
 
 ```bash
-composer require moe/laravel-vendor-b2b
+composer require moe/laravel-vendor-b2b:dev-main
 php artisan vendor:publish --provider="Moe\VendorB2B\VendorB2BServiceProvider" --tag="vendor-b2b-config"
 php artisan vendor:publish --provider="Moe\VendorB2B\VendorB2BServiceProvider" --tag="vendor-b2b-migrations"
 php artisan migrate
@@ -62,10 +62,10 @@ $po = $poService->create($vendorId, [
 ### PO Workflow
 
 ```php
-$poService->submit($po);      // draft → pending
-$poService->approve($po);     // pending → approved
-$poService->ship($po);        // approved → shipped
-$poService->receive($po, $inspectionData); // shipped → received
+$poService->submit($po);      // draft â†’ pending
+$poService->approve($po);     // pending â†’ approved
+$poService->ship($po);        // approved â†’ shipped
+$poService->receive($po, $inspectionData); // shipped â†’ received
 ```
 
 ### Vendor Payout

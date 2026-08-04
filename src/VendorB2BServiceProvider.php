@@ -22,12 +22,14 @@ class VendorB2BServiceProvider extends ServiceProvider
     {
         $this->loadMigrationsFrom(__DIR__.'/../database/migrations');
 
-        $this->publishes([
-            __DIR__.'/../config/vendor-b2b.php' => config_path('vendor-b2b.php'),
-        ], 'vendor-b2b-config');
+        if ($this->app->runningInConsole()) {
+            $this->publishes([
+                __DIR__.'/../config/vendor-b2b.php' => config_path('vendor-b2b.php'),
+            ], 'vendor-b2b-config');
 
-        $this->publishes([
-            __DIR__.'/../database/migrations' => database_path('migrations'),
-        ], 'vendor-b2b-migrations');
+            $this->publishes([
+                __DIR__.'/../database/migrations' => database_path('migrations'),
+            ], 'vendor-b2b-migrations');
+        }
     }
 }
