@@ -11,7 +11,7 @@ class VendorDocument extends Model
 {
     use SoftDeletes;
 
-    protected $table;
+    protected $table = 'vendor_documents';
 
     protected $fillable = [
         'vendor_id',

@@ -13,7 +13,7 @@ class PurchaseOrder extends Model
 {
     use SoftDeletes;
 
-    protected $table;
+    protected $table = 'purchase_orders';
 
     public const STATUS_DRAFT = 'draft';
     public const STATUS_PENDING = 'pending';
@@ -95,6 +95,7 @@ class PurchaseOrder extends Model
         return $this->belongsTo(Vendor::class);
     }
 
+    /** @return HasMany<PurchaseOrderItem, $this> */
     public function items(): HasMany
     {
         return $this->hasMany(PurchaseOrderItem::class);

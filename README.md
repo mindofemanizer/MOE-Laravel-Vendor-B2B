@@ -1,6 +1,6 @@
-﻿# MOE-Laravel-Vendor-B2B
+# MOE-Laravel-Vendor-B2B
 
-Vendor B2B module for MOE ecosystem â€” Vendor, Purchase Order, Payout.
+Vendor B2B module for MOE ecosystem — Vendor, Purchase Order, Payout.
 
 ## Installation
 
@@ -62,10 +62,10 @@ $po = $poService->create($vendorId, [
 ### PO Workflow
 
 ```php
-$poService->submit($po);      // draft â†’ pending
-$poService->approve($po);     // pending â†’ approved
-$poService->ship($po);        // approved â†’ shipped
-$poService->receive($po, $inspectionData); // shipped â†’ received
+$poService->submit($po);      // draft → pending
+$poService->approve($po);     // pending → approved
+$poService->ship($po);        // approved → shipped
+$poService->receive($po, $inspectionData); // shipped → received
 ```
 
 ### Vendor Payout

@@ -14,7 +14,7 @@ class Vendor extends Model implements VendorInterface
 {
     use SoftDeletes;
 
-    protected $table;
+    protected $table = 'vendors';
 
     protected $fillable = [
         'user_id',

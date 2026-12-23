@@ -13,7 +13,7 @@ class VendorPayout extends Model implements PayoutableInterface
 {
     use SoftDeletes;
 
-    protected $table;
+    protected $table = 'vendor_payouts';
 
     public const STATUS_PENDING = 'pending';
     public const STATUS_APPROVED = 'approved';
