@@ -5,7 +5,7 @@ Vendor B2B module for MOE ecosystem — Vendor, Purchase Order, Payout.
 ## Installation
 
 ```bash
-composer require moe/laravel-vendor-b2b:dev-main
+composer require moe/laravel-vendor-b2b:^1.0
 php artisan vendor:publish --provider="Moe\VendorB2B\VendorB2BServiceProvider" --tag="vendor-b2b-config"
 php artisan vendor:publish --provider="Moe\VendorB2B\VendorB2BServiceProvider" --tag="vendor-b2b-migrations"
 php artisan migrate
@@ -103,7 +103,7 @@ return [
 
 ## Requirements
 
-- PHP ^8.2
+- PHP ^8.3
 - Laravel ^12.0|^13.0
 - `moe/laravel-core`
 - `moe/laravel-inventory`
