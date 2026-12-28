@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 
 use Moe\VendorB2B\Tests\TestCase;
 
